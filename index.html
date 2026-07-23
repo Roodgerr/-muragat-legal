@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MurAgat — Privacy Policy / Политика конфиденциальности</title>
+<style>
+  :root {
+    --primary: #2563EB;
+    --text: #1E293B;
+    --secondary: #64748B;
+    --bg: #F8FAFC;
+    --surface: #FFFFFF;
+    --border: #E2E8F0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: 24px;
+    margin: 0;
+  }
+  .lang-switch {
+    display: inline-flex;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 4px;
+  }
+  .lang-switch button {
+    border: none;
+    background: transparent;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--secondary);
+  }
+  .lang-switch button.active {
+    background: var(--primary);
+    color: white;
+  }
+  .card {
+    background: var(--surface);
+    border-radius: 16px;
+    padding: 24px 28px;
+    border: 1px solid var(--border);
+  }
+  .card h2 {
+    font-size: 19px;
+    margin-top: 28px;
+    margin-bottom: 8px;
+  }
+  .card h2:first-child { margin-top: 0; }
+  .card p, .card li { color: var(--text); font-size: 15px; }
+  .updated {
+    color: var(--secondary);
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+  .placeholder {
+    background: #FEF3C7;
+    border: 1px solid #FCD34D;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #92400E;
+    margin-bottom: 24px;
+  }
+  a { color: var(--primary); }
+  .lang-block { display: none; }
+  .lang-block.active { display: block; }
+  footer {
+    text-align: center;
+    color: var(--secondary);
+    font-size: 13px;
+    margin-top: 32px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 id="page-title">Privacy Policy</h1>
+    <div class="lang-switch">
+      <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+      <button id="btn-ru" onclick="setLang('ru')">Русский</button>
+    </div>
+  </header>
+
+  <!-- ENGLISH -->
+  <div class="lang-block active" id="lang-en">
+    <div class="placeholder">⚠️ Placeholder text — replace bracketed items below with real information before using this as your official policy link.</div>
+    <div class="updated">Last updated: [23/07/2026]</div>
+    <div class="card">
+      <p>This app is developed by [Araya App] ("we," "us," "our"). This page describes what data the MurAgat app ("the App") processes and how.</p>
+
+      <h2>What data the App processes</h2>
+      <ul>
+        <li><strong>Photos and document files</strong> that you scan with the camera or select manually via "Open existing file" — processed locally on your device and/or sent to an external service for recognition (see below).</li>
+        <li><strong>The documents themselves</strong> are saved locally on your device and/or in a cloud folder that you choose (Google Drive or another app that implements the system Android folder picker). We do not have access to that cloud folder — access is granted directly by the Android operating system to your chosen cloud provider.</li>
+        <li><strong>App settings</strong> (language, theme, whether biometric app-lock is enabled, etc.) are stored locally on your device.</li>
+        <li>The App <strong>does not require creating an account</strong> and does not directly collect your name, email, or other personal identifiers.</li>
+      </ul>
+
+      <h2>Processing by third-party services</h2>
+      <p>To automatically detect a document's type, title, number, and summary, a photo of the document may be sent to <strong>OpenAI</strong> (the GPT-4o-mini model, via the official API) for analysis. Please review OpenAI's privacy policy: <a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a></p>
+      <p>The App may also use:</p>
+      <ul>
+        <li><strong>Google ML Kit Document Scanner</strong> (Google Play Services) — for detecting document edges while scanning; this processing happens on-device.</li>
+        <li><strong>Google Drive</strong> (or another cloud app of your choice) — if you choose cloud saving, files are transferred directly to your chosen provider through the standard Android system mechanism (Storage Access Framework), not through our servers.</li>
+      </ul>
+      <p>We do not share your documents with any third parties other than the ones listed above, which are only used for the features you choose to enable yourself.</p>
+
+      <h2>Advertising</h2>
+      <p>[If/when Google AdMob is integrated — describe here what data it collects, linking to Google AdMob's policy: <a href="https://support.google.com/admob/answer/6128543" target="_blank">support.google.com/admob/answer/6128543</a>. Currently the app only contains a visual placeholder with no real SDK — no actual data collection occurs from this yet.]</p>
+
+      <h2>Data storage and deletion</h2>
+      <p>Documents remain stored on your device and/or in your chosen cloud folder until you delete them yourself through the app or directly. Deleting a document via the "Delete" button in the app removes the file permanently.</p>
+      <p>A short list of the most recently saved documents (name, type, date, file path — no images) is stored locally on your device for convenience (the "Recent" section); you can clear this data by clearing the app's data in Android system settings.</p>
+
+      <h2>App permissions</h2>
+      <ul>
+        <li><strong>Camera</strong> — used for scanning documents. Only accessed when you explicitly tap "Scan Document."</li>
+        <li><strong>Internet</strong> — used to send a document photo to OpenAI for analysis and to communicate with your chosen cloud storage.</li>
+        <li><strong>Biometrics</strong> (fingerprint/face) — optional, only if you enable app-lock yourself in Settings; used solely to verify your identity when opening the app. No biometric data ever leaves your device or is sent to us.</li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>The App is not directed at children under 13 (or the applicable age under local law) and does not knowingly collect data from children.</p>
+
+      <h2>Your rights</h2>
+      <p>You may delete your saved documents at any time through the app itself or through your device's/cloud provider's file manager. You may uninstall the app entirely to remove all locally stored settings.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>We may update this policy from time to time. The date of the last update is shown at the top of this document.</p>
+
+      <h2>Contact</h2>
+      <p>For questions about this privacy policy, contact us at: [roodgerr@gmail.com]</p>
+    </div>
+  </div>
+
+  <!-- RUSSIAN -->
+  <div class="lang-block" id="lang-ru">
+    <div class="placeholder">⚠️ Текст-заготовка — замените всё в квадратных скобках на реальные данные перед тем, как использовать эту ссылку официально.</div>
+    <div class="updated">Последнее обновление: [23/07/2026]</div>
+    <div class="card">
+      <p>Это приложение разработано [Araya App] («мы», «наш»). Эта страница описывает, какие данные обрабатывает приложение MurAgat («Приложение») и как.</p>
+
+      <h2>Какие данные обрабатывает Приложение</h2>
+      <ul>
+        <li><strong>Фотографии и файлы документов</strong>, которые вы сканируете камерой или выбираете вручную через «Открыть готовый файл» — обрабатываются локально на устройстве и/или отправляются во внешний сервис для распознавания (см. ниже).</li>
+        <li><strong>Сами документы</strong> сохраняются локально на вашем устройстве и/или в облачной папке, которую вы сами выбираете (Google Диск или другое приложение, реализующее системный выбор папки Android). Мы не имеем доступа к этой облачной папке — доступ к ней предоставляет сама операционная система Android напрямую вашему выбранному облачному провайдеру.</li>
+        <li><strong>Настройки приложения</strong> (язык, тема, включена ли биометрическая блокировка входа и т.п.) хранятся локально на устройстве.</li>
+        <li>Приложение <strong>не требует создания учётной записи</strong> и не собирает имя, email или другие персональные идентификаторы напрямую.</li>
+      </ul>
+
+      <h2>Обработка через сторонние сервисы</h2>
+      <p>Для автоматического определения типа, названия, номера и краткого содержания документа фотография документа отправляется в <strong>OpenAI</strong> (модель GPT-4o-mini, через официальный API) для анализа. Пожалуйста, ознакомьтесь с политикой конфиденциальности OpenAI: <a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a></p>
+      <p>Приложение также может использовать:</p>
+      <ul>
+        <li><strong>Google ML Kit Document Scanner</strong> (Google Play Services) — для определения границ документа при сканировании, обработка происходит на устройстве.</li>
+        <li><strong>Google Диск</strong> (или другое облачное приложение по вашему выбору) — если вы выбираете облачное сохранение, файлы передаются напрямую выбранному вами провайдеру через стандартный системный механизм Android (Storage Access Framework), не через наши серверы.</li>
+      </ul>
+      <p>Мы не передаём ваши документы никаким другим третьим лицам, кроме перечисленных выше, необходимых для работы функций, которые вы сами включаете.</p>
+
+      <h2>Реклама</h2>
+      <p>[Если/когда будет подключена реклама Google AdMob — опишите здесь, какие данные она собирает, со ссылкой на политику Google AdMob: <a href="https://support.google.com/admob/answer/6128543" target="_blank">support.google.com/admob/answer/6128543</a>. Пока в приложении только визуальная заглушка без реального SDK — реальный сбор данных не производится.]</p>
+
+      <h2>Хранение и удаление данных</h2>
+      <p>Документы хранятся на вашем устройстве и/или в выбранной вами облачной папке до тех пор, пока вы не удалите их сами через приложение или напрямую. Удаление через кнопку «Удалить» в приложении удаляет файл безвозвратно.</p>
+      <p>Небольшой список из нескольких последних сохранённых документов (название, тип, дата, путь к файлу — без изображений) хранится локально на устройстве для удобства (раздел «Недавние»); вы можете очистить эти данные, удалив данные приложения в системных настройках Android.</p>
+
+      <h2>Разрешения приложения</h2>
+      <ul>
+        <li><strong>Камера</strong> — для сканирования документов. Используется только при явном нажатии «Сканировать документ».</li>
+        <li><strong>Интернет</strong> — для отправки фотографии документа в OpenAI на анализ и для взаимодействия с выбранным облачным хранилищем.</li>
+        <li><strong>Биометрия</strong> (отпечаток/лицо) — опционально, только если вы сами включите блокировку входа в Настройках; используется исключительно для проверки личности при входе в приложение, никакие биометрические данные не покидают ваше устройство и не передаются нам.</li>
+      </ul>
+
+      <h2>Дети</h2>
+      <p>Приложение не предназначено для детей младше 13 (или применимого по местному законодательству возраста) лет и не собирает данные, зная, что они принадлежат ребёнку.</p>
+
+      <h2>Ваши права</h2>
+      <p>Вы можете в любой момент удалить сохранённые документы через само приложение или через файловый менеджер устройства/облачного провайдера. Вы можете полностью удалить приложение, чтобы удалить все локально хранимые настройки.</p>
+
+      <h2>Изменения в этой политике</h2>
+      <p>Мы можем время от времени обновлять эту политику. Дата последнего обновления указана в начале документа.</p>
+
+      <h2>Контакты</h2>
+      <p>По вопросам, связанным с этой политикой конфиденциальности, свяжитесь с нами: [roodgerr@gmail.com]</p>
+    </div>
+  </div>
+
+  <footer>MurAgat</footer>
+</div>
+
+<script>
+  function setLang(lang) {
+    document.getElementById('lang-en').classList.toggle('active', lang === 'en');
+    document.getElementById('lang-ru').classList.toggle('active', lang === 'ru');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
+    document.getElementById('page-title').textContent = lang === 'en' ? 'Privacy Policy' : 'Политика конфиденциальности';
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('muragat-privacy-lang', lang); } catch (e) {}
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('muragat-privacy-lang'); } catch (e) {}
+    if (saved === 'ru') setLang('ru');
+  })();
+</script>
+</body>
+</html>
